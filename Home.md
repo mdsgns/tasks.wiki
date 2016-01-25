@@ -15,3 +15,5 @@ Welcome to the tasks wiki!
 - YFG team pics
 
 - udc vids
+
+- Adelso Adam Headshots
